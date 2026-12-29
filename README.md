@@ -29,5 +29,5 @@ Open [http://localhost:3000](http://localhost:3000).
 
 ## Demo Video
 
-- Add your Loom / YouTube demo video link here.
+- Demo video link here.
 - https://drive.google.com/file/d/1nJg7PoMHPEzalcHxrWsXYJyicTKJdFvG/view?usp=sharing
